@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import pandas as pd; df=pd.read_csv\\('/Users/dillon/Football-data/pl_standard.csv'\\); print\\(df.columns.tolist\\(\\)\\)\")"
+    ]
+  }
+}
